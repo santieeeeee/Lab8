@@ -18,8 +18,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            app:cardCornerRadius="8dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="0dp"
+        app:strokeColor="@color/border"
+        app:strokeWidth="1dp"
+            app:cardElevation="0dp"
             app:cardBackgroundColor="@color/card_bg">
 
             <LinearLayout
@@ -32,7 +34,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Определение типов данных Java"
-                    android:textColor="@color/primary_dark"
+                    android:textColor="@color/text_primary"
                     android:textSize="20sp"
                     android:textStyle="bold" />
 
@@ -51,11 +53,11 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            android:background="#E8F5E9"
+            android:background="@drawable/bg_hint"
             android:padding="8dp"
             android:text="@string/gesture_hint_main"
             android:textAlignment="center"
-            android:textColor="@color/success_green"
+            android:textColor="@color/text_secondary"
             android:textSize="13sp"
             android:textStyle="bold" />
 
@@ -64,8 +66,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            app:cardCornerRadius="8dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="0dp"
+        app:strokeColor="@color/border"
+        app:strokeWidth="1dp"
+            app:cardElevation="0dp"
             app:cardBackgroundColor="@color/card_bg">
 
             <LinearLayout
@@ -94,7 +98,11 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="@string/input_number_hint"
-                    app:boxBackgroundMode="outline">
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusTopStart="0dp"
+                    app:boxCornerRadiusTopEnd="0dp"
+                    app:boxCornerRadiusBottomStart="0dp"
+                    app:boxCornerRadiusBottomEnd="0dp">
 
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/et_number"
@@ -118,7 +126,11 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:hint="@string/input_divisor_hint"
-                        app:boxBackgroundMode="outline">
+                        app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusTopStart="0dp"
+                    app:boxCornerRadiusTopEnd="0dp"
+                    app:boxCornerRadiusBottomStart="0dp"
+                    app:boxCornerRadiusBottomEnd="0dp">
 
                         <com.google.android.material.textfield.TextInputEditText
                             android:id="@+id/et_divisor"
@@ -146,8 +158,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            app:cardCornerRadius="8dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="0dp"
+        app:strokeColor="@color/border"
+        app:strokeWidth="1dp"
+            app:cardElevation="0dp"
             app:cardBackgroundColor="@color/card_bg">
 
             <LinearLayout
@@ -172,32 +186,52 @@
 
                     <RadioButton
                         android:id="@+id/rb_min_type"
-                        android:layout_width="wrap_content"
+                        android:layout_width="match_parent"
                         android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/bg_mode_item"
+                        android:button="@null"
+                        android:paddingHorizontal="16dp"
+                        android:paddingVertical="12dp"
                         android:checked="true"
                         android:text="@string/mode_min_type"
-                        android:textColor="@color/text_primary" />
+                        android:textColor="@color/mode_text" />
 
                     <RadioButton
                         android:id="@+id/rb_bit_size"
-                        android:layout_width="wrap_content"
+                        android:layout_width="match_parent"
                         android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/bg_mode_item"
+                        android:button="@null"
+                        android:paddingHorizontal="16dp"
+                        android:paddingVertical="12dp"
                         android:text="@string/mode_bit_size"
-                        android:textColor="@color/text_primary" />
+                        android:textColor="@color/mode_text" />
 
                     <RadioButton
                         android:id="@+id/rb_byte_size"
-                        android:layout_width="wrap_content"
+                        android:layout_width="match_parent"
                         android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/bg_mode_item"
+                        android:button="@null"
+                        android:paddingHorizontal="16dp"
+                        android:paddingVertical="12dp"
                         android:text="@string/mode_byte_size"
-                        android:textColor="@color/text_primary" />
+                        android:textColor="@color/mode_text" />
 
                     <RadioButton
                         android:id="@+id/rb_division"
-                        android:layout_width="wrap_content"
+                        android:layout_width="match_parent"
                         android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/bg_mode_item"
+                        android:button="@null"
+                        android:paddingHorizontal="16dp"
+                        android:paddingVertical="12dp"
                         android:text="@string/mode_division"
-                        android:textColor="@color/text_primary" />
+                        android:textColor="@color/mode_text" />
                 </RadioGroup>
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
@@ -207,8 +241,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            app:cardCornerRadius="8dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="0dp"
+        app:strokeColor="@color/border"
+        app:strokeWidth="1dp"
+            app:cardElevation="0dp"
             app:cardBackgroundColor="@color/card_bg">
 
             <LinearLayout
@@ -232,7 +268,7 @@
 
                     <Button
                         android:id="@+id/btn_clear"
-                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        style="@style/Widget.Lab8.Button.Outlined"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
@@ -242,7 +278,7 @@
 
                 <Button
                     android:id="@+id/btn_open_details"
-                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    style="@style/Widget.Lab8.Button.Text"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
@@ -256,8 +292,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            app:cardCornerRadius="8dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="0dp"
+        app:strokeColor="@color/border"
+        app:strokeWidth="1dp"
+            app:cardElevation="0dp"
             app:cardBackgroundColor="@color/card_bg">
 
             <LinearLayout
@@ -279,7 +317,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:background="#F0F4F8"
+                    android:background="@drawable/bg_result"
                     android:padding="12dp"
                     android:text="@string/result_placeholder"
                     android:textColor="@color/text_primary"

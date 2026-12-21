@@ -59,13 +59,13 @@ public class DetailsActivity extends AppCompatActivity {
     private void initData() {
         allDataTypes = new ArrayList<>();
         allDataTypes.add(new JavaDataType("byte", 1, 8, "-128", "127",
-                "Самый маленький целочисленный тип со знаком (2's complement).", "#E57373"));
+                "Самый маленький целочисленный тип со знаком (2's complement).", "#B85450"));
         allDataTypes.add(new JavaDataType("short", 2, 16, "-32,768", "32,767",
-                "16-разрядное целое число со знаком.", "#81C784"));
+                "16-разрядное целое число со знаком.", "#5E9C6B"));
         allDataTypes.add(new JavaDataType("int", 4, 32, "-2,147,483,648", "2,147,483,647",
-                "Стандартный целочисленный тип по умолчанию в языке Java.", "#64B5F6"));
+                "Стандартный целочисленный тип по умолчанию в языке Java.", "#4A86C5"));
         allDataTypes.add(new JavaDataType("long", 8, 64, "-9,223,372,036,854,775,808", "9,223,372,036,854,775,807",
-                "64-разрядное целое число для работы с очень большими значениями.", "#BA68C8"));
+                "64-разрядное целое число для работы с очень большими значениями.", "#8F6BB3"));
     }
 
     private void setupSpinner() {

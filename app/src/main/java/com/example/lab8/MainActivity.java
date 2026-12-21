@@ -127,15 +127,6 @@ public class MainActivity extends AppCompatActivity {
                             return true;
                         }
                     }
-                } else {
-                    if (Math.abs(diffY) > SWIPE_THRESHOLD && Math.abs(velocityY) > SWIPE_VELOCITY_THRESHOLD) {
-                        if (diffY > 0) {
-                            // Swipe Down -> Clear inputs
-                            clearAll();
-                            Toast.makeText(MainActivity.this, R.string.toast_cleared_gesture, Toast.LENGTH_SHORT).show();
-                            return true;
-                        }
-                    }
                 }
                 return false;
             }

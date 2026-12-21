@@ -17,8 +17,8 @@
     <string name="details_title">Справочник типов данных Java</string>
     <string name="btn_back">Назад к расчету</string>
 
-    <string name="gesture_hint_main">👈 Свайп влево — перейти к справочнику | 👇 Свайп вниз / 2-тап — очистка</string>
-    <string name="gesture_hint_details">👉 Свайп вправо — вернуться на главный экран</string>
+    <string name="gesture_hint_main">Свайп влево — справочник  |  Двойное касание — очистка</string>
+    <string name="gesture_hint_details">Свайп вправо — вернуться на главный экран</string>
     <string name="toast_cleared_gesture">Поля очищены жестом</string>
     <string name="toast_swiped_to_details">Переход в справочник по свайпу</string>
     <string name="toast_swiped_to_main">Возврат на главный экран по свайпу</string>

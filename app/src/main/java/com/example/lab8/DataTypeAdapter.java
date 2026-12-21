@@ -53,7 +53,7 @@ public class DataTypeAdapter extends ArrayAdapter<JavaDataType> {
             // Custom badge rounded background with color
             GradientDrawable drawable = new GradientDrawable();
             drawable.setShape(GradientDrawable.RECTANGLE);
-            drawable.setCornerRadius(12f);
+            drawable.setCornerRadius(0f);
             try {
                 drawable.setColor(Color.parseColor(item.getBadgeColorHex()));
             } catch (Exception e) {
