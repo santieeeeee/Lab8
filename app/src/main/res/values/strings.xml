@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Java Data Types Calculator</string>
+    <string name="input_number_hint">Введите целое число</string>
+    <string name="input_divisor_hint">Введите делитель</string>
+    <string name="label_select_preset">Пресеты чисел:</string>
+    <string name="label_select_mode">Выберите режим расчета:</string>
+    <string name="mode_min_type">Минимальный тип Java</string>
+    <string name="mode_bit_size">Размер в битах</string>
+    <string name="mode_byte_size">Размер в байтах</string>
+    <string name="mode_division">Деление числа</string>
+    <string name="only_positive">Только положительные числа</string>
+    <string name="btn_calculate">Рассчитать</string>
+    <string name="btn_clear">Очистить</string>
+    <string name="btn_open_details">Перейти к справочнику</string>
+    <string name="result_placeholder">Результат расчета будет отображен здесь</string>
+    <string name="details_title">Справочник типов данных Java</string>
+    <string name="btn_back">Назад к расчету</string>
+
+    <string name="gesture_hint_main">👈 Свайп влево — перейти к справочнику | 👇 Свайп вниз / 2-тап — очистка</string>
+    <string name="gesture_hint_details">👉 Свайп вправо — вернуться на главный экран</string>
+    <string name="toast_cleared_gesture">Поля очищены жестом</string>
+    <string name="toast_swiped_to_details">Переход в справочник по свайпу</string>
+    <string name="toast_swiped_to_main">Возврат на главный экран по свайпу</string>
+
+    <string name="filter_all">Все типы данных</string>
+
+    <string name="err_invalid_input">Недопустимый ввод данных</string>
+    <string name="err_must_be_positive">Недопустимый ввод данных (число должно быть > 0)</string>
+    <string name="err_division_by_zero">Недопустимость операции (деление на 0)</string>
+    <string name="err_out_of_long_bounds">Число выходит за пределы диапазона long</string>
+</resources>

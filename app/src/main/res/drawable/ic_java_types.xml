@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+
+    <!-- Background card representation -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M10,10 L190,10 A10,10 0 0,1 200,20 L200,100 A10,10 0 0,1 190,110 L10,110 A10,10 0 0,1 0,100 L0,20 A10,10 0 0,1 10,10 Z" />
+
+    <!-- Byte block: 1 byte / 8 bit -->
+    <path
+        android:fillColor="#E57373"
+        android:pathData="M15,25 L50,25 A4,4 0 0,1 54,29 L54,91 A4,4 0 0,1 50,95 L15,95 A4,4 0 0,1 11,91 L11,29 A4,4 0 0,1 15,25 Z" />
+
+    <!-- Short block: 2 byte / 16 bit -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M60,25 L95,25 A4,4 0 0,1 99,29 L99,91 A4,4 0 0,1 95,95 L60,95 A4,4 0 0,1 56,91 L56,29 A4,4 0 0,1 60,25 Z" />
+
+    <!-- Int block: 4 byte / 32 bit -->
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M105,25 L140,25 A4,4 0 0,1 144,29 L144,91 A4,4 0 0,1 140,95 L105,95 A4,4 0 0,1 101,91 L101,29 A4,4 0 0,1 105,25 Z" />
+
+    <!-- Long block: 8 byte / 64 bit -->
+    <path
+        android:fillColor="#BA68C8"
+        android:pathData="M150,25 L185,25 A4,4 0 0,1 189,29 L189,91 A4,4 0 0,1 185,95 L150,95 A4,4 0 0,1 146,91 L146,29 A4,4 0 0,1 150,25 Z" />
+
+    <!-- Top decorative gear / code symbol -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M100,5 L106,12 L94,12 Z" />
+
+</vector>
